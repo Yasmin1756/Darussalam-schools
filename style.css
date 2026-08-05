@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: white;
+}
+body img{
+    cursor: pointer;
+}
+/* body p, h4{
+    color: white;
+} */
+/* navber */
+
+nav{
+    padding: 0px 100px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #030634;
+}
+.nav-left{
+    display: flex;
+    align-items: center;
+    color: white;
+}
+.nav-left h3{
+    cursor: pointer;
+}
+.nav-right{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+.nav-right a{
+    text-decoration: none;
+    color:white;
+}
+.nav-right a:hover{
+    color: red;
+}
+
+/* header */
+
+header{
+    background-image: url(../../IF/Cover.jpg);
+    height: 70vh;
+    padding: 100px;
+    color: white;
+
+}
+header p{
+    display: inline-block;
+    color: black;
+    background-color: red;
+}
+header h3{
+    text-align: left;
+}
+/* Main */
+main{
+    padding: 100px;
+    display: flex;
+    justify-content: space-between;
+    background-color: cornflowerblue;
+
+}
+main img{
+    border-radius: 8px;
+}
+.main{
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+}
+.main p{
+    color: white;
+}
+.main h1{
+    color: blue;
+    text-decoration: underline;
+}
+/* section */
+
+section{
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    background-color: cornsilk;
+}
+section h2{
+    color: blue;
+}
+section h4,h3{
+    text-align: center;
+}
+.container{
+    display: flex;
+    gap: 16px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    border: 4px solid blue;
+    border-radius: 8px;
+    gap: 8px;
+    flex: 1;
+    padding: 16px;
+}
+.card h3{
+    color: red;
+}
+.card img{
+    border-radius: 8px;
+}
+.card p{
+    color: rgb(74, 73, 73);
+}
+
+/* footer */
+
+footer{
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    text-align: center;
+    gap: 24px;
+    background-color: gainsboro;
+}
+.footer{
+    display: flex;
+    margin: auto;
+    gap: 100px;
+
+}
+.footer p{
+    color: gray;
+}
+.footer div{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
